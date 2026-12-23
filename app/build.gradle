@@ -1,0 +1,16 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.manishfood.admin"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.manishfood.admin"
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+}

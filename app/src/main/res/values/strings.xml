@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ManishFood Admin</string>
+    <string name="tts_channel_name">Hindi speech</string>
+    <string name="tts_channel_description">Controls Hindi text-to-speech playback.</string>
+    <string name="tts_speaking">Speaking in Hindi</string>
+    <string name="tts_stop">Stop speaking</string>
+    <string name="tts_init_failed">Text-to-speech could not start.</string>
+    <string name="hindi_voice_unavailable">Hindi voice data is unavailable on this device.</string>
+    <string name="tts_speech_failed">Could not speak this text.</string>
+</resources>
